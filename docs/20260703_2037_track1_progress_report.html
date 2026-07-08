@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NLPCC 2026 Task 10 Track 1 进度报告</title>
+<style>
+body { font-family: "Microsoft YaHei", "PingFang SC", "SimSun", sans-serif; max-width: 900px; margin: 40px auto; padding: 0 20px; line-height: 1.8; color: #222; }
+h1 { text-align: center; font-size: 24px; border-bottom: 2px solid #333; padding-bottom: 10px; }
+h2 { font-size: 18px; margin-top: 28px; color: #1a1a1a; border-left: 4px solid #2563eb; padding-left: 10px; }
+h3 { font-size: 15px; margin-top: 18px; }
+.subtitle { text-align: center; color: #666; font-size: 14px; }
+table { border-collapse: collapse; width: 100%; margin: 12px 0 20px; font-size: 14px; }
+th, td { border: 1px solid #ccc; padding: 8px 12px; text-align: left; }
+th { background: #f0f4ff; font-weight: bold; }
+ul { padding-left: 24px; }
+li { margin: 4px 0; }
+.note { background: #fffbeb; border: 1px solid #f59e0b; padding: 12px 16px; border-radius: 6px; font-size: 14px; }
+</style>
+</head>
+<body>
+<h1>NLPCC 2026 Task 10 Track 1 进度报告</h1>
+<p class="subtitle">科学声明验证 — 从数据集到可运行 Baseline 的完整实现记录<br>报告日期：2026年07月03日</p>
+
+<div class="note">
+<b>打开说明：</b>请用 Microsoft Word、WPS 或 LibreOffice 打开 .docx 文件。
+若在 Cursor/VS Code 中打开 docx 会显示乱码（那是压缩包内部 XML，不是文档内容）。
+也可直接打开同目录下的 .html 文件在浏览器中阅读。
+</div>
+
+<h2>一、选题方向与任务定位</h2>
+<p>本课题参与 NLPCC 2026 共享任务 10，聚焦 Track 1：陈述级科学声明验证。起点：仅有数据集与 GUIDELINES，零代码。</p>
+<h3>1.1 为什么选 Track 1</h3>
+<ul>
+<li>任务目标清晰，数据完整（3333 条 / 17547 句）</li>
+<li>可渐进：检索+Prompt → 微调模型</li>
+<li>技术栈成熟：BM25、LLM、JSONL</li>
+</ul>
+
+<h3>1.2 五类标签</h3>
+<table>
+<tr><th>标签</th><th>含义</th></tr>
+<tr><td>Supported</td><td>被证据充分支持</td></tr>
+<tr><td>Unsupported Causal Mechanistic</td><td>因果/机制超出证据</td></tr>
+<tr><td>Unsupported Entity</td><td>实体不被证据支持</td></tr>
+<tr><td>Scope Overgeneralization</td><td>结论过度泛化</td></tr>
+<tr><td>Contradiction</td><td>与证据矛盾</td></tr>
+</table>
+
+<h2>二、整体设计思路</h2>
+<p><b>Retrieve → Classify</b>：证据展平 → BM25 检索 → DeepSeek 5 类分类 → JSONL 输出</p>
+<table>
+<tr><th>路线</th><th>目录</th><th>定位</th></tr>
+<tr><td>Route A</td><td>baseline/</td><td>BM25 + DeepSeek，快速跑通</td></tr>
+<tr><td>Route B</td><td>track1/</td><td>DeBERTa 微调冲分</td></tr>
+</table>
+
+<h2>三、已实现内容</h2>
+<table>
+<tr><th>模块</th><th>功能</th></tr>
+<tr><td>run.py</td><td>CLI 入口</td></tr>
+<tr><td>data_loader.py</td><td>JSONL 加载</td></tr>
+<tr><td>evidence_builder.py</td><td>证据展平</td></tr>
+<tr><td>retriever.py</td><td>BM25 检索</td></tr>
+<tr><td>prompt.py / llm.py / infer.py</td><td>5 类分类推理</td></tr>
+</table>
+
+<h3>今日时间线</h3>
+<table>
+<tr><th>时间</th><th>里程碑</th><th>状态</th></tr>
+<tr><td>16:00</td><td>搭建 baseline</td><td>完成</td></tr>
+<tr><td>16:11</td><td>接入 DeepSeek</td><td>完成</td></tr>
+<tr><td>17:43</td><td>testp1 586 条</td><td>完成</td></tr>
+<tr><td>19:52</td><td>升级 5 类标签</td><td>完成</td></tr>
+<tr><td>19:55</td><td>20 条评测 20.74%</td><td>完成</td></tr>
+<tr><td>19:55+</td><td>traindev 全量推理</td><td>进行中</td></tr>
+</table>
+
+<h2>四、结果与产出</h2>
+<table>
+<tr><th>指标</th><th>数值（20条小样）</th></tr>
+<tr><td>Score</td><td>20.74%</td></tr>
+<tr><td>Macro-F1</td><td>31.49%</td></tr>
+<tr><td>PEM</td><td>10.00%</td></tr>
+<tr><td>句子准确率</td><td>69.23%</td></tr>
+</table>
+
+<h2>五、明日计划</h2>
+<ul>
+<li>P0：traindev 全量评分 + Codabench 提交</li>
+<li>P1：few-shot Prompt 优化 + 检索增强</li>
+<li>P2：DeBERTa 微调路线评估</li>
+</ul>
+
+<h2>七、总结</h2>
+<p>从零到可运行 Track 1 baseline：代码、testp1 预测、离线评测均已打通。明日重点：全量评分与平台提交。</p>
+</body>
+</html>

@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_e5_ocr_eval_result.json
+score: 0.4647902416
+macro_f1: 0.2629138166
+num_samples: 300
+pem: 0.6666666667
+num_sentences: 1538
+sentence_accuracy: 0.9297789337

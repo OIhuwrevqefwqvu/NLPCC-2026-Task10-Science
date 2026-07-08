@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_grace_eval_result.json
+score: 0.2265588024
+macro_f1: 0.3531176049
+num_samples: 300
+pem: 0.1000000000
+num_sentences: 1538
+sentence_accuracy: 0.5747724317

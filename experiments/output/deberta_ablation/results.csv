@@ -1,0 +1,4 @@
+name,fusion,encoder,score,train_loss
+deberta_mean,mean,./models/deberta-v3-base,0.1222035754439534,5.125928273338815
+deberta_attention,attention,./models/deberta-v3-base,0.06989740227489154,4.645443441439071
+deberta_hmef,hmef,./models/deberta-v3-base,0.09987596615552781,4.5817807873491025

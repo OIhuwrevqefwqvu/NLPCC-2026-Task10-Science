@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_lora_v2a_qwen3b_eval_result.json
+score: 0.4509826140
+macro_f1: 0.2152985613
+num_samples: 300
+pem: 0.6866666667
+num_sentences: 1538
+sentence_accuracy: 0.9375812744

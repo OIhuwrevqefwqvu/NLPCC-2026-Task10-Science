@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_encoder_deberta_eval_result.json
+score: 0.4384798166
+macro_f1: 0.1936262999
+num_samples: 300
+pem: 0.6833333333
+num_sentences: 1538
+sentence_accuracy: 0.9382314694

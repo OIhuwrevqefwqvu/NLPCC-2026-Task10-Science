@@ -1,0 +1,8 @@
+Starting experiment deberta_hmef
+Config: {"name": "deberta_hmef", "encoder": "./models/deberta-v3-base", "fusion": "hmef", "use_hf": true, "epochs": 2, "batch_size": 8, "lr": "2e-5", "seed": 42, "class_weight": true, "focal_loss": true, "focal_gamma": 2, "max_length": 256}
+Epoch 1: train_loss=4.9956, score=0.0561, macro_f1=0.1092, pem=0.0030
+Saved checkpoint experiments/output/deberta_ablation/deberta_hmef/model_epoch1.pt
+Epoch 2: train_loss=4.5818, score=0.0999, macro_f1=0.1728, pem=0.0269
+Saved checkpoint experiments/output/deberta_ablation/deberta_hmef/model_epoch2.pt
+Saved metrics experiments/output/deberta_ablation/deberta_hmef/metrics.json
+Saved curves to experiments/output/deberta_ablation/deberta_hmef

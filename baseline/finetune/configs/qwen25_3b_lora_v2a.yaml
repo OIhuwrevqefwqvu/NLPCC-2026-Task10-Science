@@ -1,0 +1,37 @@
+# E8 v2a: full bundle + class balance + label-only (collapse fix; no Hybrid)
+base_model: /root/autodl-tmp/models/Qwen2.5-3B-Instruct
+load_in_4bit: true
+torch_dtype: bfloat16
+
+lora_r: 16
+lora_alpha: 32
+lora_dropout: 0.05
+target_modules:
+  - q_proj
+  - k_proj
+  - v_proj
+  - o_proj
+
+train_file: outputs/lora/v2a/train_sft.jsonl
+eval_file: outputs/lora/v2a/dev_sft.jsonl
+max_seq_length: 2048
+
+output_dir: outputs/lora/checkpoints/qwen25_3b_v2a
+num_train_epochs: 3
+per_device_train_batch_size: 2
+per_device_eval_batch_size: 2
+gradient_accumulation_steps: 8
+learning_rate: 2.0e-4
+warmup_ratio: 0.03
+logging_steps: 10
+eval_steps: 50
+save_steps: 50
+save_total_limit: 3
+seed: 42
+
+evidence_mode: full_bundle
+short_reason: false
+class_balance: oversample_negatives
+balance_before_retrieval: true
+target_per_negative: 150
+max_supported_ratio: 4.0

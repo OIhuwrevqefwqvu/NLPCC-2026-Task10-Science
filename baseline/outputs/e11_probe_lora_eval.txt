@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_lora_e11_probe_eval_result.json
+score: 0.2370842868
+macro_f1: 0.2175019070
+num_samples: 300
+pem: 0.2566666667
+num_sentences: 1538
+sentence_accuracy: 0.6371911573

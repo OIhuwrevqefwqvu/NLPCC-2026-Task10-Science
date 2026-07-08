@@ -1,0 +1,39 @@
+{
+  "source": "/root/autodl-tmp/my_projects/NLPCC-2026-Task10-Science/data/traindev-track-1.jsonl",
+  "train_records": 2999,
+  "val_records": 334,
+  "val_split": 0.1,
+  "seed": 42,
+  "train_stats": {
+    "num_records": 2999,
+    "num_sentences": 15759,
+    "avg_sentences_per_record": 5.254751583861287,
+    "label_counts": {
+      "Supported": 14776,
+      "Scope Overgeneralization": 483,
+      "Contradiction": 185,
+      "Unsupported Entity": 185,
+      "Unsupported Causal Mechanistic": 130
+    },
+    "evidence_type_counts": {
+      "image": 1820,
+      "table": 1778
+    }
+  },
+  "val_stats": {
+    "num_records": 334,
+    "num_sentences": 1788,
+    "avg_sentences_per_record": 5.3532934131736525,
+    "label_counts": {
+      "Supported": 1662,
+      "Scope Overgeneralization": 57,
+      "Contradiction": 31,
+      "Unsupported Entity": 28,
+      "Unsupported Causal Mechanistic": 10
+    },
+    "evidence_type_counts": {
+      "image": 197,
+      "table": 201
+    }
+  }
+}

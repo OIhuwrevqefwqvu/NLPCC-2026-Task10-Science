@@ -1,0 +1,40 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+*.egg-info/
+
+# Secrets — never commit
+.env
+.env.*
+!.env.example
+
+data-review-viewer.py
+final_leaderbaord/*
+
+# Large downloaded model weights (re-download via HF)
+models/
+deberta-v3-base/
+
+# Training checkpoints (large binaries, not source code)
+baseline/outputs/lora/
+baseline/outputs/encoder/
+baseline/outputs/checkpoints/
+
+# Inference outputs & logs (regenerable)
+baseline/outputs/*.jsonl
+baseline/outputs/*.json
+baseline/outputs/*.log
+!baseline/outputs/report/
+!baseline/outputs/*_eval.txt
+!baseline/outputs/dev_split_300/
+
+# Unzipped image corpus (use data/images*.zip via LFS if needed)
+data/images/
+
+# IDE / local
+.cursor/
+*.swp
+*~
+.github/

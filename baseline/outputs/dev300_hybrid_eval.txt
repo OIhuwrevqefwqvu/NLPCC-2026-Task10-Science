@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_hybrid_eval_result.json
+score: 0.4925857014
+macro_f1: 0.2851714028
+num_samples: 300
+pem: 0.7000000000
+num_sentences: 1538
+sentence_accuracy: 0.9369310793

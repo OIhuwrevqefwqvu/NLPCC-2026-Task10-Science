@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_agentic_eval_result.json
+score: 0.1294932346
+macro_f1: 0.2056531359
+num_samples: 300
+pem: 0.0533333333
+num_sentences: 1538
+sentence_accuracy: 0.6092327698

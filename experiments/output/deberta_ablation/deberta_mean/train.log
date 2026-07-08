@@ -1,0 +1,8 @@
+Starting experiment deberta_mean
+Config: {"name": "deberta_mean", "encoder": "./models/deberta-v3-base", "fusion": "mean", "use_hf": true, "epochs": 2, "batch_size": 8, "lr": "2e-5", "seed": 42, "class_weight": true, "focal_loss": true, "focal_gamma": 2, "max_length": 256}
+Epoch 1: train_loss=5.2426, score=0.0147, macro_f1=0.0265, pem=0.0030
+Saved checkpoint experiments/output/deberta_ablation/deberta_mean/model_epoch1.pt
+Epoch 2: train_loss=5.1259, score=0.1222, macro_f1=0.0947, pem=0.1497
+Saved checkpoint experiments/output/deberta_ablation/deberta_mean/model_epoch2.pt
+Saved metrics experiments/output/deberta_ablation/deberta_mean/metrics.json
+Saved curves to experiments/output/deberta_ablation/deberta_mean

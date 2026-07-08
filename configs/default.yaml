@@ -1,0 +1,9 @@
+model:
+  encoder: microsoft/deberta-v3-base
+  fusion: hmef
+  hidden_size: 768
+  num_labels: 5
+training:
+  batch_size: 8
+  lr: 2e-5
+  epochs: 3

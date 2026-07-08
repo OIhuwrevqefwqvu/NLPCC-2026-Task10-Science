@@ -1,0 +1,431 @@
+{
+  "summary": [
+    {
+      "id": "E5",
+      "desc": "Hybrid + Flat LLM",
+      "score": 0.49258570139828595,
+      "macro_f1": 0.28517140279657194,
+      "pem": 0.7,
+      "sentence_accuracy": 0.9369310793237972
+    },
+    {
+      "id": "E6",
+      "desc": "+ CrossEncoder Rerank",
+      "score": 0.49161538727165993,
+      "macro_f1": 0.2832307745433199,
+      "pem": 0.7,
+      "sentence_accuracy": 0.9362808842652796
+    },
+    {
+      "id": "P3 v2",
+      "desc": "Cascade",
+      "score": 0.41642886484848646,
+      "macro_f1": 0.3095243963636396,
+      "pem": 0.5233333333333333,
+      "sentence_accuracy": 0.8387516254876463
+    },
+    {
+      "id": "P3.5",
+      "desc": "Conditional verify",
+      "score": 0.42134419807088375,
+      "macro_f1": 0.2893550628084341,
+      "pem": 0.5533333333333333,
+      "sentence_accuracy": 0.85370611183355
+    },
+    {
+      "id": "E7",
+      "desc": "Agentic (full)",
+      "score": 0.12949323462782844,
+      "macro_f1": 0.20565313592232354,
+      "pem": 0.05333333333333334,
+      "sentence_accuracy": 0.6092327698309493
+    },
+    {
+      "id": "E7′",
+      "desc": "Agentic (conservative)",
+      "score": 0.47210545372948604,
+      "macro_f1": 0.2542109074589721,
+      "pem": 0.69,
+      "sentence_accuracy": 0.9382314694408322
+    },
+    {
+      "id": "E8 v1",
+      "desc": "LoRA (no balance)",
+      "score": 0.438479816616348,
+      "macro_f1": 0.1936262998993626,
+      "pem": 0.6833333333333333,
+      "sentence_accuracy": 0.9382314694408322
+    },
+    {
+      "id": "E8 v2a",
+      "desc": "LoRA + balance",
+      "score": 0.45098261399541295,
+      "macro_f1": 0.2152985613241592,
+      "pem": 0.6866666666666666,
+      "sentence_accuracy": 0.9375812743823146
+    },
+    {
+      "id": "E9",
+      "desc": "DeBERTa-v3 + RAG",
+      "score": 0.438479816616348,
+      "macro_f1": 0.1936262998993626,
+      "pem": 0.6833333333333333,
+      "sentence_accuracy": 0.9382314694408322
+    },
+    {
+      "id": "E10",
+      "desc": "GRACE",
+      "score": 0.22655880244413823,
+      "macro_f1": 0.3531176048882765,
+      "pem": 0.1,
+      "sentence_accuracy": 0.5747724317295189
+    },
+    {
+      "id": "E11",
+      "desc": "Guideline Probe LoRA",
+      "score": 0.23708428684232286,
+      "macro_f1": 0.21750190701797906,
+      "pem": 0.25666666666666665,
+      "sentence_accuracy": 0.6371911573472041
+    }
+  ],
+  "focus": {
+    "E5": {
+      "score": 0.49258570139828595,
+      "macro_f1": 0.28517140279657194,
+      "pem": 0.7,
+      "sentence_accuracy": 0.9369310793237972,
+      "per_label": {
+        "Supported": {
+          "tp": 1430,
+          "fp": 83,
+          "fn": 13,
+          "precision": 0.9451421017845341,
+          "recall": 0.990990990990991,
+          "f1": 0.9675236806495264,
+          "support": 1443,
+          "predicted": 1513
+        },
+        "Unsupported Causal Mechanistic": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11,
+          "predicted": 0
+        },
+        "Unsupported Entity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 16,
+          "predicted": 0
+        },
+        "Scope Overgeneralization": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 45,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 45,
+          "predicted": 0
+        },
+        "Contradiction": {
+          "tp": 11,
+          "fp": 14,
+          "fn": 12,
+          "precision": 0.44,
+          "recall": 0.4782608695652174,
+          "f1": 0.4583333333333333,
+          "support": 23,
+          "predicted": 25
+        }
+      },
+      "confusion": {
+        "Supported": {
+          "Supported": 1430,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 13
+        },
+        "Unsupported Causal Mechanistic": {
+          "Supported": 11,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 0
+        },
+        "Unsupported Entity": {
+          "Supported": 16,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 0
+        },
+        "Scope Overgeneralization": {
+          "Supported": 44,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 1
+        },
+        "Contradiction": {
+          "Supported": 12,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 11
+        }
+      }
+    },
+    "E8": {
+      "score": 0.45098261399541295,
+      "macro_f1": 0.2152985613241592,
+      "pem": 0.6866666666666666,
+      "sentence_accuracy": 0.9375812743823146,
+      "per_label": {
+        "Supported": {
+          "tp": 1439,
+          "fp": 87,
+          "fn": 4,
+          "precision": 0.9429882044560943,
+          "recall": 0.9972279972279973,
+          "f1": 0.9693499494779387,
+          "support": 1443,
+          "predicted": 1526
+        },
+        "Unsupported Causal Mechanistic": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 11,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 11,
+          "predicted": 0
+        },
+        "Unsupported Entity": {
+          "tp": 0,
+          "fp": 0,
+          "fn": 16,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 16,
+          "predicted": 0
+        },
+        "Scope Overgeneralization": {
+          "tp": 3,
+          "fp": 7,
+          "fn": 43,
+          "precision": 0.3,
+          "recall": 0.06521739130434782,
+          "f1": 0.10714285714285714,
+          "support": 46,
+          "predicted": 10
+        },
+        "Contradiction": {
+          "tp": 0,
+          "fp": 2,
+          "fn": 22,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0,
+          "support": 22,
+          "predicted": 2
+        }
+      },
+      "confusion": {
+        "Supported": {
+          "Supported": 1439,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 3,
+          "Contradiction": 1
+        },
+        "Unsupported Causal Mechanistic": {
+          "Supported": 11,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 0
+        },
+        "Unsupported Entity": {
+          "Supported": 13,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 3,
+          "Contradiction": 0
+        },
+        "Scope Overgeneralization": {
+          "Supported": 42,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 3,
+          "Contradiction": 1
+        },
+        "Contradiction": {
+          "Supported": 21,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 1,
+          "Contradiction": 0
+        }
+      }
+    },
+    "E10": {
+      "score": 0.22655880244413823,
+      "macro_f1": 0.3531176048882765,
+      "pem": 0.1,
+      "sentence_accuracy": 0.5747724317295189,
+      "per_label": {
+        "Supported": {
+          "tp": 810,
+          "fp": 8,
+          "fn": 633,
+          "precision": 0.9902200488997555,
+          "recall": 0.5613305613305614,
+          "f1": 0.7164971251658558,
+          "support": 1443,
+          "predicted": 818
+        },
+        "Unsupported Causal Mechanistic": {
+          "tp": 8,
+          "fp": 110,
+          "fn": 2,
+          "precision": 0.06779661016949153,
+          "recall": 0.8,
+          "f1": 0.125,
+          "support": 10,
+          "predicted": 118
+        },
+        "Unsupported Entity": {
+          "tp": 38,
+          "fp": 424,
+          "fn": 2,
+          "precision": 0.08225108225108226,
+          "recall": 0.95,
+          "f1": 0.15139442231075698,
+          "support": 40,
+          "predicted": 462
+        },
+        "Scope Overgeneralization": {
+          "tp": 17,
+          "fp": 99,
+          "fn": 11,
+          "precision": 0.14655172413793102,
+          "recall": 0.6071428571428571,
+          "f1": 0.23611111111111108,
+          "support": 28,
+          "predicted": 116
+        },
+        "Contradiction": {
+          "tp": 11,
+          "fp": 13,
+          "fn": 6,
+          "precision": 0.4583333333333333,
+          "recall": 0.6470588235294118,
+          "f1": 0.5365853658536585,
+          "support": 17,
+          "predicted": 24
+        }
+      },
+      "confusion": {
+        "Supported": {
+          "Supported": 810,
+          "Unsupported Causal Mechanistic": 108,
+          "Unsupported Entity": 413,
+          "Scope Overgeneralization": 99,
+          "Contradiction": 13
+        },
+        "Unsupported Causal Mechanistic": {
+          "Supported": 2,
+          "Unsupported Causal Mechanistic": 8,
+          "Unsupported Entity": 0,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 0
+        },
+        "Unsupported Entity": {
+          "Supported": 1,
+          "Unsupported Causal Mechanistic": 1,
+          "Unsupported Entity": 38,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 0
+        },
+        "Scope Overgeneralization": {
+          "Supported": 3,
+          "Unsupported Causal Mechanistic": 0,
+          "Unsupported Entity": 8,
+          "Scope Overgeneralization": 17,
+          "Contradiction": 0
+        },
+        "Contradiction": {
+          "Supported": 2,
+          "Unsupported Causal Mechanistic": 1,
+          "Unsupported Entity": 3,
+          "Scope Overgeneralization": 0,
+          "Contradiction": 11
+        }
+      }
+    }
+  },
+  "evidence_strata": {
+    "E5": {
+      "1": {
+        "n": 1269,
+        "accuracy": 0.9361702127659575
+      },
+      "2": {
+        "n": 222,
+        "accuracy": 0.9414414414414415
+      },
+      "3+": {
+        "n": 47,
+        "accuracy": 0.9361702127659575
+      }
+    },
+    "E8": {
+      "1": {
+        "n": 1269,
+        "accuracy": 0.9369582348305753
+      },
+      "2": {
+        "n": 222,
+        "accuracy": 0.9414414414414415
+      },
+      "3+": {
+        "n": 47,
+        "accuracy": 0.9361702127659575
+      }
+    },
+    "E10": {
+      "1": {
+        "n": 1269,
+        "accuracy": 0.5831363278171788
+      },
+      "2": {
+        "n": 222,
+        "accuracy": 0.5495495495495496
+      },
+      "3+": {
+        "n": 47,
+        "accuracy": 0.46808510638297873
+      }
+    }
+  },
+  "figures": [
+    "/root/autodl-tmp/my_projects/NLPCC-2026-Task10-Science/baseline/outputs/report/figures/fig1_all_experiments_metrics.png",
+    "/root/autodl-tmp/my_projects/NLPCC-2026-Task10-Science/baseline/outputs/report/figures/fig2_focus_metrics.png",
+    "/root/autodl-tmp/my_projects/NLPCC-2026-Task10-Science/baseline/outputs/report/figures/fig3_confusion_heatmaps.png",
+    "/root/autodl-tmp/my_projects/NLPCC-2026-Task10-Science/baseline/outputs/report/figures/fig4_per_class_f1.png",
+    "/root/autodl-tmp/my_projects/NLPCC-2026-Task10-Science/baseline/outputs/report/figures/fig5_evidence_strata.png",
+    "/root/autodl-tmp/my_projects/NLPCC-2026-Task10-Science/baseline/outputs/report/figures/fig6_e10_override.png"
+  ]
+}

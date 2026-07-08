@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_conditional_eval_result.json
+score: 0.4213441981
+macro_f1: 0.2893550628
+num_samples: 300
+pem: 0.5533333333
+num_sentences: 1538
+sentence_accuracy: 0.8537061118

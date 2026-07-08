@@ -1,0 +1,19 @@
+experiment:
+  name: deberta_hmef
+  encoder: ./models/deberta-v3-base
+  fusion: hmef
+  use_hf: true
+  epochs: 2
+  batch_size: 8
+  lr: 2e-5
+  seed: 42
+  class_weight: true
+  focal_loss: true
+  focal_gamma: 2
+  max_length: 256
+args:
+  config: experiments/configs/deberta_ablation.yaml
+  train_data: outputs/track1/train.jsonl
+  val_data: outputs/track1/val.jsonl
+  output_dir: experiments/output/deberta_ablation
+  device: cuda

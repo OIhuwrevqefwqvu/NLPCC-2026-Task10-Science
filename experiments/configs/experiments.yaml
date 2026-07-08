@@ -1,0 +1,22 @@
+experiments:
+  - name: debug_hmef
+    encoder: lite
+    fusion: hmef
+    use_hf: false
+    epochs: 1
+    batch_size: 16
+    lr: 2e-4
+    seed: 42
+    class_weight: false
+    focal_loss: false
+
+  - name: debug_mean
+    encoder: lite
+    fusion: mean
+    use_hf: false
+    epochs: 1
+    batch_size: 16
+    lr: 2e-4
+    seed: 42
+    class_weight: false
+    focal_loss: false

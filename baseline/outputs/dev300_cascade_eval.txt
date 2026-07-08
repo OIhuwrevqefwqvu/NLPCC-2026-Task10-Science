@@ -1,0 +1,8 @@
+Track 1 evaluation complete
+result_file: outputs/dev300_cascade_eval_result.json
+score: 0.2891949303
+macro_f1: 0.2550565272
+num_samples: 300
+pem: 0.3233333333
+num_sentences: 1538
+sentence_accuracy: 0.7113133940
